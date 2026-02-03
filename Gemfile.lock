@@ -135,7 +135,7 @@ GEM
     grape-entity (1.0.1)
       activesupport (>= 3.0.0)
       multi_json (>= 1.3.2)
-    grape-swagger (2.1.3)
+    grape-swagger (2.1.4)
       grape (>= 1.7, < 4.0)
     grape-swagger-rails (0.7.0)
       ostruct
@@ -230,7 +230,7 @@ GEM
     pp (0.6.3)
       prettyprint
     prettyprint (0.2.0)
-    prism (1.8.0)
+    prism (1.9.0)
     psych (5.3.1)
       date
       stringio
